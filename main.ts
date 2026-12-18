@@ -10,6 +10,7 @@
 // a specific, slightly formal accusation, and formal is funnier.
 // Nothing in the line explains itself, so the picture assembles
 // instantly and the deadpan tone never has to raise its voice.
+// Past midnight the kitchen belongs to whoever is still listening.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const entry =
